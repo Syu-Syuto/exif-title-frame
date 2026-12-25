@@ -288,20 +288,6 @@ function download() {
     const w = window.open();
     w.document.write(`
       <title>${filename}</title>
-<meta property="og:title" content="EXIFフレーム生成ツール byしゅう">
-<meta property="og:description" content="写真に撮影情報を添えて、フレーム画像を作成。">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://syu-syuto.github.io/exif-title-frame/">
-<meta property="og:image" content="https://syu-syuto.github.io/exif-title-frame/share-card.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="EXIFフレーム生成ツール byしゅう">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="EXIFフレーム生成ツール byしゅう">
-<meta name="twitter:description" content="写真に撮影情報を添えて、フレーム画像を作成。">
-<meta name="twitter:image" content="https://syu-syuto.github.io/exif-title-frame/share-card.png">
-<meta name="twitter:image:alt" content="EXIFフレーム生成ツール byしゅう">
-
       <img src="${dataUrl}" style="width:100%;">
       <p style="text-align:center;">長押しして保存してください</p>
     `);
